@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Professional Registration Form</h2>
+
+<form action="success.html" method="get">
+
+            <!-- Personal Info -->
+            <h3>Personal Information</h3>
+            <div class="row">
+                <div class="input-group">
+                    <label>First Name *</label>
+                    <input type="text" name="fname" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Last Name *</label>
+                    <input type="text" name="lname" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Date of Birth *</label>
+                    <input type="date" name="dob" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Gender *</label>
+                    <select name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <h3>Contact Information</h3>
+            <div class="row">
+                <div class="input-group">
+                    <label>Email *</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number *</label>
+                    <input type="text" name="phone" required>
+                </div>
+            </div>
+
+            <!-- Address Info -->
+            <h3>Residential Address</h3>
+            <div class="row">
+                <div class="input-group">
+                    <label>Address Line 1 *</label>
+                    <input type="text" name="addr1" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Address Line 2</label>
+                    <input type="text" name="addr2">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>City *</label>
+                    <input type="text" name="city" required>
+                </div>
+
+                <div class="input-group">
+                    <label>State *</label>
+                    <input type="text" name="state" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Postal Code *</label>
+                    <input type="text" name="zip" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Country *</label>
+                    <select name="country" required>
+                        <option>India</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Account Details -->
+            <h3>Account Details</h3>
+            <div class="row">
+                <div class="input-group">
+                    <label>Username *</label>
+                    <input type="text" name="uname" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password *</label>
+                    <input type="password" name="pass" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Complete Registration</button>
+        </form>
+    </div>
+
+</body>
+</html>

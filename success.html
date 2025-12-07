@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Successful</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 70%;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: green;
+            text-align: center;
+        }
+
+        .success-icon {
+            font-size: 60px;
+            color: green;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .btn {
+            display: block;
+            width: 250px;
+            margin: 25px auto;
+            padding: 10px;
+            text-align: center;
+            background: green;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="success-icon">✔</div>
+    <h2>Registration Successful!</h2>
+    <p style="text-align:center;">Thank you for registering. Below is a summary of the information you submitted.</p>
+
+    <table>
+        <tr><td><b>Full Name:</b></td><td id="fullName"></td></tr>
+        <tr><td><b>Date of Birth:</b></td><td id="dob"></td></tr>
+        <tr><td><b>Gender:</b></td><td id="gender"></td></tr>
+        <tr><td><b>Email:</b></td><td id="email"></td></tr>
+        <tr><td><b>Phone:</b></td><td id="phone"></td></tr>
+        <tr><td><b>Address:</b></td><td id="address"></td></tr>
+        <tr><td><b>Username:</b></td><td id="uname"></td></tr>
+    </table>
+
+    <a href="register.html" class="btn">Register Another Account</a>
+</div>
+
+<script>
+    // Read URL parameters
+    const params = new URLSearchParams(window.location.search);
+
+    document.getElementById("fullName").innerHTML = params.get("fname") + " " + params.get("lname");
+    document.getElementById("dob").innerHTML = params.get("dob");
+    document.getElementById("gender").innerHTML = params.get("gender") ?? "N/A";
+    document.getElementById("email").innerHTML = params.get("email");
+    document.getElementById("phone").innerHTML = params.get("phone");
+
+    document.getElementById("address").innerHTML =
+        params.get("addr1") + ", " +
+        params.get("addr2") + ", " +
+        params.get("city") + ", " +
+        params.get("state") + " " +
+        params.get("zip") + ", " +
+        params.get("country");
+
+    document.getElementById("uname").innerHTML = params.get("uname");
+</script>
+
+</body>
+</html>
